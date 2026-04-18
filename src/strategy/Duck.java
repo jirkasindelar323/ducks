@@ -1,9 +1,11 @@
+package strategy;
+
 public abstract class Duck {
     /*
     The Strategy Pattern defines a family of algorithms,
     encapsulates each one, and makes them interchangeable.
     Strategy lets the algorithm vary independently from
-    clients that use it. (client: Duck; family of algorithms: FlyBehavior)
+    clients that use it. (client: strategy.Duck; family of algorithms: strategy.FlyBehavior)
     */
     protected FlyBehavior flyBehavior;
     protected QuackBehavior quackBehavior;
