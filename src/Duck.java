@@ -15,4 +15,12 @@ public abstract class Duck {
     public void performQuack(){
         quackBehavior.performQuack();
     }
+
+    public void setFlyBehavior(FlyBehavior flyBehavior){
+        this.flyBehavior=flyBehavior;
+    }
+
+    public void setQuackBehavior(QuackBehavior quackBehavior){
+        this.quackBehavior=quackBehavior;
+    }
 }
