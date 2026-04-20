@@ -21,12 +21,12 @@ public class SwingObserverExample {
     }
     static class AngelListener implements ActionListener {
         public void actionPerformed(ActionEvent event) {
-            System.out.println("Don’t do it, you might regret it!");
+            IO.println("Don’t do it, you might regret it!");
         }
     }
     static class DevilListener implements ActionListener {
         public void actionPerformed(ActionEvent event) {
-            System.out.println("Come on, do it!");
+            IO.println("Come on, do it!");
         }
     }
 }

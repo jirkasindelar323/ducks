@@ -14,7 +14,7 @@ public class InputTest {
                             new BufferedInputStream(
                                     new FileInputStream("src/decorator/test.txt")));
             while((c = in.read()) >= 0) {
-                System.out.print((char)c);
+                IO.print((char)c);
             }
             in.close();
         } catch (IOException e) {
