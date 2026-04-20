@@ -13,6 +13,15 @@ public class Soy extends CondimentDecorator{
     }
 
     public double cost() {
-        return .25 + beverage.cost();
+        return costBySize() + beverage.cost();
+    }
+
+    private double costBySize(){
+        return switch (getSize()) {
+            case "venti" -> 0.10;
+            case "tall" -> 0.20;
+            case "grande" -> 0.15;
+            default -> throw new IllegalArgumentException("wrong size");
+        };
     }
 }

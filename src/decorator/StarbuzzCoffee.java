@@ -3,6 +3,7 @@ package decorator;
 public class StarbuzzCoffee {
     static void main() {
         Beverage beverage = new Espresso();
+        beverage.setSize("venti");
         System.out.println(beverage.getDescription()
                 + " $" + beverage.cost());
         Beverage beverage2 = new DarkRoast();
