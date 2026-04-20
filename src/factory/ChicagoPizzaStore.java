@@ -3,15 +3,12 @@ package factory;
 public class ChicagoPizzaStore extends PizzaStore{
 
     public Pizza createPizza(String type) {
-        if (type.equals("cheese")) {
-            return new ChicagoStyleCheesePizza();
-        }/* else if (type.equals("pepperoni") {
-            return new ChicagoStylePepperoniPizza();
-        } else if (type.equals("clam") {
-            return new ChicagoStyleClamPizza();
-        } else if (type.equals("veggie") {
-            return new ChicagoStyleVeggiePizza();
-        }*/
-        return null;
+        return switch (type) {
+            case "cheese" -> new ChicagoStyleCheesePizza();
+            case "pepperoni" -> new ChicagoStylePepperoniPizza();
+            case "clam" -> new ChicagoStyleClamPizza();
+            case "veggie" -> new ChicagoStyleVeggiePizza();
+            default -> null;
+        };
     }
 }
