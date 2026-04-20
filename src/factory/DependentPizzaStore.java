@@ -1,5 +1,10 @@
 package factory;
-
+/*
+This version of the
+PizzaStore depends on all
+those pizza objects, because
+it’s creating them directly.
+*/
 public class DependentPizzaStore {
     public Pizza createPizza(String style, String type) {
         Pizza pizza = null;

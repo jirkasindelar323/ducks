@@ -1,6 +1,6 @@
 package factory;
 
-public class CaliforniaStyleCheesePizza extends Pizza{
+public class CaliforniaStyleCheesePizza extends Pizza {
     public CaliforniaStyleCheesePizza() {
         name = "California Standard Cheese Pizza";
         dough = "Normal Crust Dough";
