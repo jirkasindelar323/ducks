@@ -8,22 +8,22 @@ public abstract class Pizza {
     String sauce;
     ArrayList<String> toppings = new ArrayList<>();
     void prepare() {
-        System.out.println("Preparing " + name);
-        System.out.println("Tossing dough...");
-        System.out.println("Adding sauce...");
-        System.out.println("Adding toppings: ");
+        IO.println("Preparing " + name);
+        IO.println("Tossing dough...");
+        IO.println("Adding sauce...");
+        IO.println("Adding toppings: ");
         for (String topping : toppings) {
-            System.out.println(" " + topping);
+            IO.println(" " + topping);
         }
     }
     void bake() {
-        System.out.println("Bake for 25 minutes at 350");
+        IO.println("Bake for 25 minutes at 350");
     }
     void cut() {
-        System.out.println("Cutting the pizza into diagonal slices");
+        IO.println("Cutting the pizza into diagonal slices");
     }
     void box() {
-        System.out.println("Place pizza in official PizzaStore box");
+        IO.println("Place pizza in official PizzaStore box");
     }
     public String getName() {
         return name;
