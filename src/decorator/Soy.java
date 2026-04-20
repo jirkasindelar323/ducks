@@ -7,6 +7,9 @@ public class Soy extends CondimentDecorator{
     public Soy(Beverage beverage) {
         this.beverage = beverage;
     }
+    public String getSize() {
+        return beverage.getSize();
+    }
 
     public String getDescription() {
         return beverage.getDescription() + ",Soy";
